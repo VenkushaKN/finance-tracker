@@ -1,0 +1,26 @@
+[
+    {
+        "date": "2026-03-08",
+        "amount": 500.0,
+        "category": "food",
+        "description": "dinner"
+    },
+    {
+        "date": "2026-03-08",
+        "amount": 800.0,
+        "category": "entertainment",
+        "description": "sports"
+    },
+    {
+        "date": "2026-03-08",
+        "amount": 1200.0,
+        "category": "entertainment",
+        "description": "dance"
+    },
+    {
+        "date": "2026-03-08",
+        "amount": 200.0,
+        "category": "food",
+        "description": "snack"
+    }
+]
